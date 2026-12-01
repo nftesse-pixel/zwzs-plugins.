@@ -1,4 +1,10 @@
+
 {
+  "schema": 1,
+  "name": "Zwzs Plugins",
+  "description": "Official Zwzs plugin repository",
+  "author": "nftesse-pixel",
+  "homepage": "https://github.com/nftesse-pixel/Zwzs-Plugins",
   "plugins": [
     {
       "id": "combo_zwezds_plugin",
