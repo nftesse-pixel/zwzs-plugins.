@@ -1,16 +1,9 @@
 {
-  "schema": 1,
-  "name": "KingH Plugins",
-  "description": "Plugins by @kingh",
-  "author": "@kingh",
-  "plugins": [
-    {
-      "id": "combo_zwezds_plugin",
-      "name": "KingH_Stars",
-      "description": " смотреть платные фото telegram без звёзд в Telegram",
-      "author": "@kingh",
-      "version": "1.0.0",
-      "file": "combo_zwezds_plugin.elyx"
-    }
-  ]
+  "id": "combo_zwezds_plugin",
+  "name": "Zwzs Combo Plugin",
+  "version": "1.0.0",
+  "description": "My ExteraGram plugin",
+  "file": "combo_zwezds_plugin.elyx",
+  "sha256": "adf4bd6d289de9b28a57333a4b342b25b59e9f008fb538b4241c185356e7b327",
+  "size": 22767
 }
