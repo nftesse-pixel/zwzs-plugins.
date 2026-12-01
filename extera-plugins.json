@@ -1,9 +1,13 @@
 {
-  "id": "combo_zwezds_plugin",
-  "name": "Zwzs Combo Plugin",
-  "version": "1.0.0",
-  "description": "My ExteraGram plugin",
-  "file": "combo_zwezds_plugin.elyx",
-  "sha256": "adf4bd6d289de9b28a57333a4b342b25b59e9f008fb538b4241c185356e7b327",
-  "size": 22767
+  "plugins": [
+    {
+      "id": "combo_zwezds_plugin",
+      "name": "Zwzs Combo Plugin",
+      "version": "1.0.0",
+      "description": "My ExteraGram plugin",
+      "file": "combo_zwezds_plugin.elyx",
+      "sha256": "adf4bd6d289de9b28a57333a4b342b25b59e9f008fb538b4241c185356e7b327",
+      "size": 22767
+    }
+  ]
 }
