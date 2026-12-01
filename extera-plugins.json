@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "name": "Skdh_zwezd",
-  "description": "плагин для просмотра фотографии за звёзды бесплатно)",
-  "author": "@Skdh",
-  "plugins": []
+  "name": "KingH Plugins",
+  "description": "Plugins by @kingh",
+  "author": "@kingh",
+  "plugins": [
+    {
+      "id": "combo_zwezds_plugin",
+      "name": "KingH_Stars",
+      "description": " смотреть платные фото telegram без звёзд в Telegram",
+      "author": "@kingh",
+      "version": "1.0.0",
+      "file": "combo_zwezds_plugin.elyx"
+    }
+  ]
 }
